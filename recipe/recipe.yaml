@@ -1,5 +1,5 @@
 context:
-  version: "2.4.1"
+  version: "2.5.0"
 
 recipe:
   name: griffe
@@ -7,7 +7,7 @@ recipe:
 
 source:
   url: https://github.com/mkdocstrings/griffe/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 4ee80b9a42e24c5f50da9dd8255fe3ab3fea37e4b6981b62b111bfb27b1f4179
+  sha256: 70c9a52c83310b414f3789de14edc450111ab68169532e64756a0b0147e9fcac
   # We need to patch griffe's version discovery script until they remove the PDM backend
   # https://github.com/mkdocstrings/griffe/blob/2666aaabe9b93f70c3dcde46ac284251a065a5c1/pyproject.toml#L2-L4
   patches:
